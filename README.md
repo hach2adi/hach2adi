@@ -62,8 +62,7 @@ An AI-powered web platform that automates parts of the recruitment process. (Yes
 
 `React` `FastAPI` `PostgreSQL` `Python` `spaCy` `Sentence-BERT` `Mistral 7B` `Ollama`
 
-### Web Development & Data Solutions internship, OCP Group
-*Production Department, Gantour, Benguerir (April 2024)*
+### Web Development & Data Solutions
 
 - Built internal React dashboards for easier data access and activity tracking
 - Connected front-end interfaces to back-end services and MySQL databases
