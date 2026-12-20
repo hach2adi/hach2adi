@@ -3,7 +3,7 @@
 <h3 align="center">Engineering student in Data Science & IoT · Applied AI · Full-stack development</h3>
 
 <p align="center">
-  Building intelligent, data-driven solutions, from the data to the interface.
+  <i>Turning coffee into code, and messy data into useful decisions. ☕</i>
 </p>
 
 <p align="center">
@@ -29,6 +29,24 @@ I like taking a real need and turning it into a working solution, from analysis 
 - 🤝 **Open to:** collaborating on projects that use technology to solve concrete, real-world problems
 - 📸 **Outside of code:** photography
 
+```python
+class Oumaima:
+    def __init__(self):
+        self.studying   = "Data Science & IoT Engineering @ Sup MTI Rabat"
+        self.based_in   = "Morocco 🇲🇦"
+        self.speaks     = ["Arabic", "French", "English"]
+        self.fuel       = ["caffeine", "curiosity", "good documentation"]
+        self.learning   = ["Transformers", "foundation models", "RAG"]
+        self.looking_for = "6-month PFE internship, February 2027"
+
+    def debug(self, bug):
+        # Step 1: read the error message. Step 2: actually read it.
+        return "fixed (it was a missing comma)"
+
+    def say_hi(self):
+        return "Let's build something useful. 🚀"
+```
+
 ---
 
 ## 🚀 Featured work
@@ -36,7 +54,7 @@ I like taking a real need and turning it into a working solution, from analysis 
 ### Recruitia: intelligent recruitment platform
 *Industrial project*
 
-An AI-powered web platform that automates parts of the recruitment process.
+An AI-powered web platform that automates parts of the recruitment process. (Yes, I taught a machine to read CVs, so recruiters can spend their time talking to people.)
 
 - Semantic CV analysis and candidate–job matching using NLP
 - Language models (Mistral 7B) to analyze applications and generate personalized interview questions
@@ -103,6 +121,15 @@ An AI-powered web platform that automates parts of the recruitment process.
 
 ---
 
+## 💬 Ask me about
+
+- The latest in AI, and which of it is actually useful vs. just hype
+- Web development best practices
+- Book recommendations on technology and science
+- Photography, and why a good shot and a good commit both need patience 📸
+
+---
+
 ## 🤝 Let's connect
 
 If you're hiring for a PFE internship, or you want to talk about AI, data or web development, I'd love to hear from you.
@@ -110,5 +137,5 @@ If you're hiring for a PFE internship, or you want to talk about AI, data or web
 📫 [hachchadi.oumaima@gmail.com](mailto:hachchadi.oumaima@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/hach2adi)
 
 <p align="center">
-  <sub>Thanks for stopping by.</sub>
+  <sub>You scrolled all the way to the bottom of a README. That's the attention to detail I bring to code reviews too. 😄</sub>
 </p>
