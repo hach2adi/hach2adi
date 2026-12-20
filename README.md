@@ -1,75 +1,114 @@
-<h1 align="center">Hi there! 👋 I'm Oumaima</h1>
-<h3 align="center">Web Development Specialist. Crafting the future with logic, syntax, and a touch of caffeine.</h3>
+<h1 align="center">Hi, I'm Oumaima 👋</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hach2adi&label=Profile%20views&color=0e75b6&style=flat" alt="hach2adi" /> </p>
+<h3 align="center">Engineering student in Data Science & IoT · Applied AI · Full-stack development</h3>
 
-# 💫 About Me:
-
-- 👩🏻‍💻 **Full Stack Web developer sharing my journey and learnings in tech.**
-
-- 💭 Currently learning **about data analytics and dataviz!**
-
-- 🔭 I’m working **on enhancing my programming skills and exploring new technologies in the field of artificial intelligence.**
-
-- 🌱 I’m next planning on exploring **machine **learning techniques and diving deeper into natural language processing.**
-
-- 👯 I’m looking to collaborate on **innovative projects that leverage technology to address real-world challenges and make a positive impact.**
-
-- 🤝 I’m looking for help with **refining my understanding of distributed systems and optimizing code for performance.**
-
-- 💬 Ask me about **the latest trends in AI, web development best practices, or recommendations for interesting books on technology and science.**
-
-- 📫 How to reach me: **Feel free to connect with me on LinkedIn or drop me an email at [hachchadi.oumaima@gmail.com].**
-
-- ⚡ Fun fact: **I'm also passionate about photography and love capturing moments that tell unique stories.**
-
-## 🧰 Languages and Tools:
-
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-<img align="left" alt="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
-<img align="left" alt="Angular" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" />
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-<img align="left" alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-<img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-<img align="left" alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
-<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="NodeJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-<img align="left" alt="C++" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-line.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<img align="left" alt="Bash" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
-<br />
-
-## 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=hach2adi&theme=dark&hide_border=false)<br>
-![](https://github-readme-stats.vercel.app/api?username=hach2adi&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=hach2adi&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=hach2adi&theme=onedark&no-frame=false&no-bg=false&margin-w=4)
-
-## ⚡ My mission
-<p>
-  Actively developing *innovative* web solutions that drive positive change and impact various industries. Continuously *challenging* conventional thinking, contributing to alternative approaches in web development. Embracing diversity and inclusion in the workplace, valuing varied perspectives and experiences. Actively seeking like-minded professionals, collaborators, and mentors to explore uncharted territories and make a meaningful impact on the world. Feel free to connect if you share a passion for leveraging technology, *driving positive change*, or exploring *new horizons*!
+<p align="center">
+  Building intelligent, data-driven solutions, from the data to the interface.
 </p>
 
-# 🏄‍♂️ Connect with me:
-
-<p align="left">
-  <a href="https://linkedin.com/in/hach2adi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hach2adi" height="30" width="40" /></a> 
-  <a href="https://stackoverflow.com/users/hach2adi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="hach2adi" height="30" width="40" /></a> 
-  <a href="https://instagram.com/hach2adi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="hach2adi" height="30" width="40" /></a> 
-  <a href="https://dribbble.com/hach2adi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="hach2adi" height="30" width="40" /></a> 
-  <a href="https://medium.com/hach2adi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="hach2adi" height="30" width="40" /></a> 
-  <a href="https://www.leetcode.com/hach2adi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="hach2adi" height="30" width="40" /></a> 
-  <a href="https://discord.gg/hach2adi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="hach2adi" height="30" width="40" /></a> 
+<p align="center">
+  <a href="https://linkedin.com/in/hach2adi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:hachchadi.oumaima@gmail.com"><img src="https://img.shields.io/badge/Email-6D1F27?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-## 😂 Don't mind this part please
-<img align="center" src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-6--month%20PFE%20internship%20%7C%20Feb%202027-2EA44F?style=for-the-badge" alt="Open to a PFE internship starting February 2027"/>
+</p>
 
 ---
 
-<h3 align="center">Thank you for visiting my page & have a nice day 👋 </h3>
+## 💫 About me
 
+I'm a final-year engineering student at **Sup MTI Rabat** (Computer Engineering, Data Science & IoT track). I started in full-stack web development, and today I focus on **applied AI**: machine learning, deep learning, NLP and LLM-based applications.
+
+I like taking a real need and turning it into a working solution, from analysis and data to implementation.
+
+- 🎯 **Looking for:** a 6-month PFE (final-year) internship starting **February 2027**, in applied AI, machine learning, data science or software engineering
+- 🔭 **Currently exploring:** Transformer architectures, foundation models, RAG and LLM applications
+- 🧱 **Background:** full-stack web (React, Node.js, PHP/Laravel), REST APIs, SQL databases
+- 🤝 **Open to:** collaborating on projects that use technology to solve concrete, real-world problems
+- 📸 **Outside of code:** photography
+
+---
+
+## 🚀 Featured work
+
+### Recruitia: intelligent recruitment platform
+*Industrial project*
+
+An AI-powered web platform that automates parts of the recruitment process.
+
+- Semantic CV analysis and candidate–job matching using NLP
+- Language models (Mistral 7B) to analyze applications and generate personalized interview questions
+- A scoring system that helps recruiters quickly identify the best-matching profiles
+
+`React` `FastAPI` `PostgreSQL` `Python` `spaCy` `Sentence-BERT` `Mistral 7B` `Ollama`
+
+### Web Development & Data Solutions internship, OCP Group
+*Production Department, Gantour, Benguerir (April 2024)*
+
+- Built internal React dashboards for easier data access and activity tracking
+- Connected front-end interfaces to back-end services and MySQL databases
+- Wrote and optimized SQL queries for reporting
+
+`React` `Laravel` `PHP` `MySQL` `SQL` `REST API` `Git`
+
+---
+
+## 🧰 Skills
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL%20%7C%20PL%2FSQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
+
+**Data science, ML & AI**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+
+**Web & APIs**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
+**Databases & tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+---
+
+## 🎓 Education
+
+- **Engineering Degree, Computer Engineering (Data Science & IoT)**, Sup MTI, Rabat · 2025 – Present
+- **Bachelor's Degree, Information Systems Engineering**, Sup MTI, Rabat · 2024 – 2025
+- **Specialized Technician Diploma, Digital Development (Full Stack Web)**, ISTA, Benguerir · 2022 – 2024
+
+---
+
+## 🤝 Let's connect
+
+If you're hiring for a PFE internship, or you want to talk about AI, data or web development, I'd love to hear from you.
+
+📫 [hachchadi.oumaima@gmail.com](mailto:hachchadi.oumaima@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/hach2adi)
+
+<p align="center">
+  <sub>Thanks for stopping by.</sub>
+</p>
